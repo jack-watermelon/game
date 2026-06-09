@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LianLianKan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game-container">
+  <header class="top-bar">
+    <div class="timer" id="timer">01:30</div>
+    <div class="score" id="score">0</div>
+    <div class="level-name" id="levelName">Easy</div>
+  </header>
+  <div class="board-wrapper">
+    <div class="board" id="board"></div>
+  </div>
+  <footer class="bottom-bar">
+    <div class="controls">
+      <button class="btn" id="hintBtn">Hint (<span id="hintCount">3</span>)</button>
+      <button class="btn" id="restartBtn">Restart</button>
+    </div>
+    <div class="level-selector">
+      <button class="level-btn active" data-level="easy">Easy</button>
+      <button class="level-btn" data-level="medium">Medium</button>
+      <button class="level-btn" data-level="hard">Hard</button>
+    </div>
+  </footer>
+</div>
+<div class="overlay" id="overlay">
+  <div class="message" id="message"></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
